@@ -101,11 +101,11 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnQuiet).setOnClickListener { sendMacro("q") }
 
         val macros = mapOf<Button, String>(
-            findViewById(R.id.mHelp) to "?", findViewById(R.id.mT) to "T",
-            findViewById(R.id.mK) to "K",    findViewById(R.id.mE) to "E",
-            findViewById(R.id.mL) to "L",    findViewById(R.id.mG1) to "1",
-            findViewById(R.id.mG2) to "2",   findViewById(R.id.mG3) to "3",
-            findViewById(R.id.mX) to "X"
+            findViewById<Button>(R.id.mHelp) to "?", findViewById<Button>(R.id.mT) to "T",
+            findViewById<Button>(R.id.mK) to "K",    findViewById<Button>(R.id.mE) to "E",
+            findViewById<Button>(R.id.mL) to "L",    findViewById<Button>(R.id.mG1) to "1",
+            findViewById<Button>(R.id.mG2) to "2",   findViewById<Button>(R.id.mG3) to "3",
+            findViewById<Button>(R.id.mX) to "X"
         )
         macros.forEach { (b, cmd) -> b.setOnClickListener {
             if (cmd == "X") { authorized = false; simOpen = false; engActive = false }
