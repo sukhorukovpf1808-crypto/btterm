@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="4dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnDevices" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Устройства" />
+        <Button android:id="@+id/btnConnect" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Подключить" />
+    </LinearLayout>
+
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:id="@+id/log" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:fontFamily="monospace"
+            android:textSize="12sp" android:padding="6dp" android:textIsSelectable="true" />
+    </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnTabPult" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="ПУЛЬТ" />
+        <Button android:id="@+id/btnTabTerm" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="ТЕРМИНАЛ" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/panelPult" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ГАЗ" android:textStyle="bold" android:paddingEnd="6dp" />
+            <TextView android:id="@+id/tvGas" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:minWidth="48dp" />
+            <SeekBar android:id="@+id/seekGas" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:max="100" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ТОРМОЗ" android:textStyle="bold" android:paddingEnd="6dp" />
+            <TextView android:id="@+id/tvBrake" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:minWidth="48dp" />
+            <SeekBar android:id="@+id/seekBrake" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:max="100" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ТЕМП \u00b0C" android:textStyle="bold" android:paddingEnd="6dp" />
+            <TextView android:id="@+id/tvTemp" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:minWidth="48dp" />
+            <SeekBar android:id="@+id/seekTemp" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:max="70" android:progress="60" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnSim" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="SIM ВКЛ/ВЫКЛ" />
+            <Button android:id="@+id/btnMotors" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="МОТОРЫ с/р" />
+            <Button android:id="@+id/btnRev" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="РЕВЕРС" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnBat" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="АКБ цикл" />
+            <Button android:id="@+id/btnStatus" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="СТАТУС z" />
+            <Button android:id="@+id/btnKtest" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="K-ТЕСТ" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnFrzSpeed" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ФРИЗ скор." />
+            <Button android:id="@+id/btnFrzR" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ФРИЗ прав." />
+            <Button android:id="@+id/btnFrzL" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ФРИЗ лев." />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnTempC" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ОБЕ c" />
+            <Button android:id="@+id/btnTempB" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="БАТ cb" />
+            <Button android:id="@+id/btnTempU" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="УЛ cu" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnOpenSim" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ОТКР. ПУЛЬТ" />
+            <Button android:id="@+id/btnCloseSim" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ЗАКР. ПУЛЬТ" />
+            <Button android:id="@+id/btnQuiet" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="ТИШИНА BT" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/panelTerm" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:visibility="gone">
+
+        <HorizontalScrollView android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:id="@+id/mHelp"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="?" />
+                <Button android:id="@+id/mT"      android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Телеметрия T" />
+                <Button android:id="@+id/mK"      android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Курки K" />
+                <Button android:id="@+id/mE"      android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Журнал E" />
+                <Button android:id="@+id/mL"      android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Замок L" />
+                <Button android:id="@+id/mG1"     android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Передача 1" />
+                <Button android:id="@+id/mG2"     android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Передача 2" />
+                <Button android:id="@+id/mG3"     android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Передача 3" />
+                <Button android:id="@+id/mEng"    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ИНЖЕНЕРКА" />
+                <Button android:id="@+id/mEngOut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Выход Q" />
+                <Button android:id="@+id/mX"      android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сессия X" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText android:id="@+id/input" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="команда/число..."
+                android:fontFamily="monospace" android:inputType="text"
+                android:imeOptions="actionSend" android:maxLines="1" />
+            <ToggleButton android:id="@+id/tglCRLF" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textOn="LF" android:textOff="LF"
+                android:checked="true" />
+            <Button android:id="@+id/btnSend" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text=">>>" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
